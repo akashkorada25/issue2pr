@@ -108,12 +108,14 @@ Each run writes `summary.md` (resolve rate, median steps, tokens, per-task and p
 
 ### Results
 
-<!-- Replace with the summary.md from your own runs. -->
-| Configuration | Resolved | Median steps | Tokens (in / out) |
-|---|---|---|---|
-| Reference solutions (`--oracle`) | 8/8 | n/a | n/a |
-| `claude-sonnet-5-5`, self-review on | _run `issue2pr bench`_ | | |
-| `claude-sonnet-5-5`, `--no-review` | | | |
+Run on 2026-12-07, one attempt per task:
+
+| Configuration | Resolved | Bugs | Features | Median LLM turns | Median tool calls | Total tokens (in / out) | Median time per task |
+|---|---|---|---|---|---|---|---|
+| `claude-sonnet-5-5`, self-review on | **8/8 (100%)** | 6/6 | 2/2 | 4 | 7 | 96,225 / 14,240 | 12.7 s |
+| Reference solutions (`--oracle`) | 8/8 | 6/6 | 2/2 | n/a | n/a | n/a | n/a |
+
+The whole 8-task run used about 110k tokens, roughly 14k per task. Every fix also passed the hidden tests the agent never saw.
 
 ## Tests
 
@@ -125,6 +127,7 @@ The agent tests drive the real loop with a `ScriptedLLM`. They cover a successfu
 
 ## Roadmap
 
+- [ ] Repeat runs (`--repeats 3`) and a `--no-review` ablation
 - [ ] Add real-world tasks mined from closed issues and their PRs in small open-source Python repos
 - [ ] Batch mode: label-triggered runs from a GitHub Action (`issue2pr` label → draft PR)
 - [ ] Repo map (symbols and imports) in the first prompt to cut exploration steps
