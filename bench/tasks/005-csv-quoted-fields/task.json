@@ -1,0 +1,6 @@
+{
+  "id": "005-csv-quoted-fields",
+  "title": "CSV parser breaks on quoted commas",
+  "category": "bug",
+  "difficulty": "medium"
+}

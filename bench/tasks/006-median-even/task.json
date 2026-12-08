@@ -1,0 +1,6 @@
+{
+  "id": "006-median-even",
+  "title": "median wrong for even-length input",
+  "category": "bug",
+  "difficulty": "easy"
+}

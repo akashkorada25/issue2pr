@@ -1,0 +1,6 @@
+{
+  "id": "003-shared-default-tags",
+  "title": "tags leak between notes",
+  "category": "bug",
+  "difficulty": "easy"
+}

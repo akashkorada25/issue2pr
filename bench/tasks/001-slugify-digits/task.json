@@ -1,0 +1,6 @@
+{
+  "id": "001-slugify-digits",
+  "title": "slugify drops digits",
+  "category": "bug",
+  "difficulty": "easy"
+}

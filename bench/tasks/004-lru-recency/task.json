@@ -1,0 +1,6 @@
+{
+  "id": "004-lru-recency",
+  "title": "LRU cache evicts recently used keys",
+  "category": "bug",
+  "difficulty": "medium"
+}

@@ -1,0 +1,6 @@
+{
+  "id": "002-pagination-off-by-one",
+  "title": "paginate skips the first page",
+  "category": "bug",
+  "difficulty": "easy"
+}

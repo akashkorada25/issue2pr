@@ -1,0 +1,6 @@
+{
+  "id": "007-overdraft-guard",
+  "title": "withdraw allows overdrafts",
+  "category": "feature",
+  "difficulty": "medium"
+}

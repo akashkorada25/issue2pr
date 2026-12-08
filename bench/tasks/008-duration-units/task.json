@@ -1,0 +1,6 @@
+{
+  "id": "008-duration-units",
+  "title": "parse_duration only accepts XhYm",
+  "category": "feature",
+  "difficulty": "medium"
+}
